@@ -1,0 +1,5 @@
+crewai[google-genai]
+gradio
+python-dotenv
+ddgs
+litellm
